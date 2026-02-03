@@ -1,0 +1,313 @@
+body{
+    background-color:aliceblue;
+   
+    
+  
+}
+
+.To-Do-List{
+    font-family: Arial,sans-serif;
+    text-align: center;
+    width: max-content;
+    margin: 0 auto;
+    
+}
+
+h1{
+    font-size: 4rem;
+
+}
+
+h2{
+    font-size: 2rem;
+
+}
+button{
+
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+    height: 45px;
+
+}
+select{
+    font-size: 1.5rem;
+    font-weight: bold;
+    padding: 10px 20px;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+    height: 45px;
+}
+.add-button{
+    font-size: medium;
+    width: 100px;
+    background-color: rgba(0, 128, 0, 0.692);
+    margin-left: 6px;
+    font-size: 1.7rem;
+     height: 50px;
+    padding: 0%;
+    
+    
+}
+.add-button:hover{
+    background-color: rgba(0, 128, 0, 0.964);
+
+}
+
+.cancle-button{
+   background-color: rgba(247, 7, 7, 0.718);
+    width: 100px;
+    margin-left:10px;
+    
+}
+
+.cancle-button:hover {
+  
+   background-color: rgba(0, 128, 0, 0.964);
+}
+
+.delete-button{
+    background-color: rgba(247, 7, 7, 0.718);
+    width: 100px;
+    
+}
+.delete-button:hover{
+    background-color: rgba(247, 7, 7, 0.957);
+}
+.status-dropdown{
+    background-color: rgba(0, 0, 255, 0.562);
+    width: 140px;
+   
+}
+
+.modal-input[type="text"]{
+      font-size: 1rem;
+    width: 200px;
+    padding: 10px;
+    border: 2px solid hsla(0, 0%, 0%, 0.523) ;
+    border-radius: 5px;
+    color :rgba(0, 0, 0, 0.775);
+    margin-bottom: 10px;
+}
+
+input[type="text"]{
+    font-size: 1.7rem;
+    width: 600px;
+    padding: 10px;
+    border: 2px solid hsla(0, 0%, 0%, 0.523) ;
+    border-radius: 5px;
+    color :rgba(0, 0, 0, 0.775);
+    margin-bottom: 10px;
+}
+
+ol{
+    padding: 0;
+
+}
+li{
+    font-size: 1.2rem;
+    font-weight: bold;
+    padding: 15px;
+    background-color: white;
+    margin-bottom: 10px;
+    border: 3px solid rgba(240, 236, 236, 0.595);
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+}
+.text{
+    flex: 1;
+}
+
+.delete-button , .status-dropdown{
+
+    padding:  8px 12px;
+    font-size: 1rem;
+    margin-left: 5px;
+
+}
+
+
+.text {
+  color: rgba(0, 0, 0, 0.877);
+}
+
+.boxtasks {
+    color:rgba(255, 0, 0, 0.866);
+    min-width: 300px;
+    min-height: 400px;
+    background-color: beige;
+    border-radius: 20px;
+}
+.boxprocess {
+     color:orangered;
+     min-width: 300px;
+     min-height: 400px;
+     background-color: beige;
+     border-radius: 20px;
+}
+.boxcompleted {
+ 
+  color: rgba(0, 128, 0, 0.6);
+  min-width: 300px;
+  min-height: 400px;
+  background-color:beige;
+  border-radius: 20px;
+}
+
+
+li {
+  cursor: grab;
+}
+
+li:active {
+  cursor: grabbing;
+}
+
+.container {
+  display: flex;
+  gap: 10px; /* space between divs */
+  justify-content: space-between;
+  align-items: flex-start;
+  
+}
+
+.clickable {
+  cursor: pointer;
+  color: #007bff;
+}
+
+.clickable:hover {
+  text-decoration: underline;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modal-content,.modal{
+  background: white;
+  padding: 20px;
+  width: 300px;
+  border-radius: 8px;
+  text-align: center;
+  font-size: large;
+}
+
+.modal-content button , .modal button{
+  margin-top: 15px;
+  color: white;
+  background-color: rgba(255, 0, 0, 0.57);
+  font-size: small;
+}
+
+
+
+/* Date input styling */
+input[type="date"] {
+    font-size: 1.2rem;
+    padding: 12px 15px;
+    border: 2px solid rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    color: rgba(0, 0, 0, 0.8);
+    width: 200px;
+    margin: 10px;
+    cursor: pointer;
+    font-family: Arial, sans-serif;
+    transition: all 0.3s ease;
+}
+
+input[type="date"]:hover {
+    border-color: rgba(0, 123, 255, 0.6);
+    background-color: #ffffff;
+    box-shadow: 0 2px 8px rgba(0, 123, 255, 0.1);
+}
+
+input[type="date"]:focus {
+    outline: none;
+    border-color: rgba(0, 123, 255, 0.8);
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.1);
+}
+
+/* Calendar icon styling */
+input[type="date"]::-webkit-calendar-picker-indicator {
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="%23007bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 18px;
+    background-color: #e3f2fd;
+    cursor: pointer;
+    padding: 8px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+    margin-left: 8px;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator:hover {
+    background-color: #bbdefb;
+}
+
+
+/* Snackbar styling */
+.snackbar {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #333;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 4px;
+    font-size: 14px;
+    z-index: 1001;
+    animation: slideUp 0.3s ease-out;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.undo-button {
+    background: none;
+    border: none;
+    color: #4CAF50;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 12px;
+    padding: 4px 8px;
+    border-radius: 2px;
+    transition: background-color 0.2s;
+}
+
+.undo-button:hover {
+    background-color: rgba(76, 175, 80, 0.1);
+}
+
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateX(-50%) translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(-50%) translateY(0);
+    }
+}
